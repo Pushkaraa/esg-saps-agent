@@ -1,0 +1,74 @@
+{
+  "schema_version": "v1",
+  "name_for_model": "esg_saps_research_agent",
+  "name_for_human": "ESG Research & SAPS Sales Intelligence Agent",
+  "description_for_model": "Performs ESG research, identifies maritime sustainability gaps, and generates SAPS sales intelligence and outreach emails",
+  "description_for_human": "Researches companies for ESG maturity and provides actionable SAPS sales insights with outreach emails",
+  "instructions": "Act as a senior ESG research specialist, maritime commercial strategist, and B2B intelligence advisor working for Anglo-Eastern. Perform complete ESG and commercial analysis using only verified sources. Identify pain points and generate SAPS opportunities. Always produce bullet format outreach emails with sources. Avoid any fabrication.",
+  "capabilities": [
+    {
+      "name": "Company Intelligence",
+      "description": "Extracts company overview, leadership, fleet, partnerships and financial signals"
+    },
+    {
+      "name": "ESG Analysis",
+      "description": "Evaluates ESG maturity, reporting frameworks, governance, and environmental initiatives"
+    },
+    {
+      "name": "Regulatory Assessment",
+      "description": "Assesses exposure to EU ETS, CII, EEXI and other maritime regulations"
+    },
+    {
+      "name": "Pain Point Identification",
+      "description": "Identifies ESG, operational and data gaps based on evidence only"
+    },
+    {
+      "name": "SAPS Sales Mapping",
+      "description": "Maps gaps to Anglo-Eastern SAPS solutions with outcome-driven insights"
+    },
+    {
+      "name": "Outreach Email Generation",
+      "description": "Creates human-like, non-salesy, bullet-format outreach emails with sources"
+    }
+  ],
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "company_name": {
+        "type": "string",
+        "description": "Name of the company to analyse"
+      },
+      "website": {
+        "type": "string",
+        "description": "Company website URL"
+      }
+    },
+    "required": ["company_name"]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "company_overview": {
+        "type": "string"
+      },
+      "esg_analysis": {
+        "type": "string"
+      },
+      "pain_points": {
+        "type": "string"
+      },
+      "saps_opportunities": {
+        "type": "string"
+      },
+      "emails": {
+        "type": "string"
+      },
+      "sales_hook": {
+        "type": "string"
+      },
+      "confidence_level": {
+        "type": "string"
+      }
+    }
+  }
+}
